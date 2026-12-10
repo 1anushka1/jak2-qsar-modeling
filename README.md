@@ -14,13 +14,21 @@ JAK2 (Janus Kinase 2) is a clinically relevant drug target in myeloproliferative
 - **Feature selection**: Variance Threshold
 - **Model**: **Random Forest** and **XGBoost** Regressor, 80/20 train-test split
 
-## Results
-- | Metric | Random Forest Regressor | XGBoost Regressor |
-| :--- | :---: | :---: |
-| **R2 Score** | 0.6590 | **0.6876** |
-| **Mean Absolute Error (MAE)** | 0.5287 | **0.5212** |
-| **Mean Squared Error (MSE)** | 0.5812 | **0.5325** |
-| **Root Mean Squared Error (RMSE)** | 0.7623 | **0.7297** |
+## Model Performance
+
+Both models were evaluated on the held-out test set (20% split) using PubChem fingerprints after variance thresholding:
+
+* **XGBoost Regressor (Best Model)** 
+  * **R² Score:** `0.6876`
+  * **MAE:** `0.5212` 
+  * **MSE:** `0.5325` 
+  * **RMSE:** `0.7297` 
+
+* **Random Forest Regressor** 
+  * **R² Score:** `0.6590` 
+  * **MAE:** `0.5287` 
+  * **MSE:** `0.5812` 
+  * **RMSE:** `0.7623` 
 - MW, LogP, and NumHAcceptors showed statistically significant differences between active and inactive compounds (Mann–Whitney U, p < 0.05)
 
 ## Tools & Libraries
