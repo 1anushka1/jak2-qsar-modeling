@@ -14,7 +14,7 @@ JAK2 (Janus Kinase 2) is a clinically relevant drug target in myeloproliferative
 - **Feature selection**: Variance Threshold
 - **Model**: **Random Forest** and **XGBoost** Regressor, 80/20 train-test split
 
-## Model Performance
+## Results
 
 Both models were evaluated on the held-out test set (20% split) using PubChem fingerprints after variance thresholding:
 
